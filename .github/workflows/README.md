@@ -1,6 +1,6 @@
-# 🔥 X-FCOLS APK BUILDER 🔥
+# 🔥 ELXZ APK BUILDER 🔥
 
-**By Emakloewe & Yuzi Dev**
+**By Elxz & Elxz Dev**
 
 Automated APK Builder using GitHub Actions
 
