@@ -10,7 +10,9 @@
    "envFp": "073d81891e2ddbdcb593f18bbdaf07d4d0ff34aedd6acec1bc5b9d1382e6527e",
    "createdAt": 1797640637541,
    "passAt": 1797640637541,
-   "lastLogin": 1797661670708
+   "lastLogin": 1797661670708,
+   "lastSeen": 1797661672662,
+   "lastSeenSaved": 1797661672662
   },
   "tes@fantys": {
    "email": "tes@fantys",
@@ -41,7 +43,7 @@
  "servers": {},
  "keys": {},
  "meta": {
-  "savedAt": 1797661670708
+  "savedAt": 1797661672662
  },
  "broadcasts": {}
 }
