@@ -1,1 +1,44 @@
-
+{
+ "users": {
+  "yuzi@fantys": {
+   "email": "yuzi@fantys",
+   "username": "YUZI",
+   "name": "YUZI",
+   "role": "owner",
+   "pass": "s1$1356a792005ba2a4599773cd11fa0014$55153bfd99f12fdb913be3b03dd525a87610a17b3cb255256ffc98a81bf44458",
+   "passEnc": "e1$RslnXFT/Rf6GsF7gpekRQq6fntFyCsUdUdq39dxY",
+   "envFp": "073d81891e2ddbdcb593f18bbdaf07d4d0ff34aedd6acec1bc5b9d1382e6527e",
+   "createdAt": 1797640637541,
+   "passAt": 1797640637541
+  },
+  "tes@fantys": {
+   "email": "tes@fantys",
+   "username": "Tes",
+   "name": "Tes",
+   "role": "user",
+   "pass": "s1$8f91cd6b7e6ce6decb16ad9bf4e89ffd$37da4a3f289e25eaabfd96547b8c5cb6777113ee14953f400231fcfdba9b88b2",
+   "passEnc": "e1$82cHzpdcq9Otjy6suYTfFsDMCKWyulWqyrbBJ7XnzeM6eDY9+oe+",
+   "createdAt": 1797640697360,
+   "passAt": 1797640697360,
+   "lastSeen": 1797658101140,
+   "lastSeenSaved": 1797658101140
+  }
+ },
+ "domains": {
+  "d_a42fa746": {
+   "id": "d_a42fa746",
+   "host": "fantys.yuzi",
+   "owner": "yuzi@fantys",
+   "createdAt": 1797640637541,
+   "members": [
+    "yuzi@fantys",
+    "tes@fantys"
+   ],
+   "isDefault": true
+  }
+ },
+ "servers": {},
+ "keys": {},
+ "meta": {},
+ "broadcasts": {}
+}
