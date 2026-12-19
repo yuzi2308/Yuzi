@@ -11,8 +11,10 @@
    "createdAt": 1797640637541,
    "passAt": 1797640637541,
    "lastLogin": 1797661670708,
-   "lastSeen": 1797661672662,
-   "lastSeenSaved": 1797661672662
+   "lastSeen": 1797663578326,
+   "lastSeenSaved": 1797663578326,
+   "lastActivity": "Tab Terminal",
+   "lastVersion": "1.3.0"
   },
   "tes@fantys": {
    "email": "tes@fantys",
@@ -43,7 +45,7 @@
  "servers": {},
  "keys": {},
  "meta": {
-  "savedAt": 1797661672662
+  "savedAt": 1797663579326
  },
  "broadcasts": {}
 }
